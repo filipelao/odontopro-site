@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — OdontoPro</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px;
+         margin: 0 auto; padding: 48px 24px; line-height: 1.6; color: #1a1a1a; }
+  h1 { color: #0D3B4D; }
+  h2 { color: #0D3B4D; margin-top: 36px; }
+  a { color: #0D3B4D; }
+  .updated { color: #777; font-size: 0.9em; }
+  ul { padding-left: 22px; }
+  .back { margin-top: 40px; display: inline-block; }
+</style>
+</head>
+<body>
+  <h1>Política de Privacidade</h1>
+  <p class="updated">Última atualização: julho de 2026</p>
+
+  <p>
+    O OdontoPro é um software desktop (Windows) para gestão de consultórios odontológicos.
+    Ele funciona <strong>100% localmente</strong>: os dados de pacientes, agenda, financeiro
+    e prontuários ficam armazenados apenas no computador onde o programa é instalado, em um
+    banco de dados criptografado, e não são enviados a nenhum servidor externo — exceto pelas
+    integrações opcionais descritas abaixo, que o próprio usuário escolhe ativar.
+  </p>
+
+  <h2>Integração com o Google Agenda (opcional)</h2>
+  <p>
+    O OdontoPro oferece, de forma <strong>opcional</strong> e <strong>individual por
+    dentista</strong>, a sincronização dos horários da agenda com o Google Agenda
+    (Google Calendar) da própria conta Google do profissional. Esta integração só é ativada
+    se o próprio dentista optar por conectar sua conta.
+  </p>
+
+  <h3>Quais dados são acessados</h3>
+  <p>Ao conectar, o OdontoPro solicita ao Google apenas dois escopos de acesso:</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/calendar.events</code> — para criar,
+      atualizar e remover eventos na agenda do próprio dentista;</li>
+    <li><code>https://www.googleapis.com/auth/userinfo.email</code> — apenas para exibir
+      qual conta está conectada (ex.: "Conectado como fulano@gmail.com").</li>
+  </ul>
+
+  <h3>Quais dados são enviados ao Google</h3>
+  <p>
+    O dentista escolhe, antes de conectar, o <strong>mínimo de informação</strong> que será
+    enviado a cada evento sincronizado:
+  </p>
+  <ul>
+    <li><strong>Só horário ocupado</strong> — o evento é criado apenas com um bloqueio de
+      horário genérico ("Ocupado"), sem qualquer dado do paciente; ou</li>
+    <li><strong>Horário + primeiro nome do paciente</strong> — o evento inclui somente o
+      primeiro nome do paciente (nunca sobrenome, procedimento, telefone, endereço ou
+      qualquer outro dado clínico ou pessoal).</li>
+  </ul>
+  <p>
+    Em nenhum caso são enviados prontuários, diagnósticos, valores financeiros, documentos
+    ou qualquer outro dado do paciente além do estritamente descrito acima.
+  </p>
+
+  <h3>Sentido da sincronização e armazenamento de credenciais</h3>
+  <ul>
+    <li>A sincronização é <strong>de mão única</strong> (OdontoPro → Google Agenda) — o
+      OdontoPro nunca lê ou importa dados do Google Agenda do usuário, apenas envia os
+      horários da própria agenda.</li>
+    <li>As credenciais de acesso (tokens OAuth) ficam armazenadas <strong>apenas no
+      computador local</strong> do usuário, protegidas por criptografia do próprio Windows
+      (DPAPI, vinculada à conta do usuário do Windows). O OdontoPro não opera servidores
+      próprios e não transmite essas credenciais a terceiros.</li>
+  </ul>
+
+  <h3>Como desconectar e revogar o acesso</h3>
+  <p>
+    O dentista pode desconectar sua conta a qualquer momento, diretamente na tela
+    "Google Agenda" do OdontoPro. Ao desconectar, o sistema remove os eventos que ele
+    mesmo criou no Google Agenda do dentista e apaga as credenciais armazenadas localmente.
+    O acesso também pode ser revogado a qualquer momento diretamente pela conta Google do
+    usuário, em
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">
+      myaccount.google.com/permissions</a>.
+  </p>
+
+  <h2>Dados de pacientes (fora da integração com o Google)</h2>
+  <p>
+    Todos os demais dados tratados pelo OdontoPro (cadastro de pacientes, prontuários,
+    agenda, financeiro, imagens clínicas, documentos etc.) permanecem exclusivamente no
+    banco de dados local e criptografado do computador onde o programa está instalado.
+    Nenhum desses dados é enviado à internet pelo OdontoPro, exceto quando o próprio usuário
+    aciona explicitamente uma integração opcional (como o envio de mensagens via WhatsApp
+    ou a sincronização com o Google Agenda aqui descrita).
+  </p>
+
+  <h2>Contato</h2>
+  <p>
+    Dúvidas sobre esta política podem ser enviadas para
+    <a href="mailto:filipe.lao@gmail.com">filipe.lao@gmail.com</a>.
+  </p>
+
+  <a class="back" href="index.html">&larr; Voltar</a>
+</body>
+</html>
